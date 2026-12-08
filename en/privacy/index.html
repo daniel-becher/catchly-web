@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy | Catchly</title>
+<meta name="description" content="Privacy policy for catchlyai.com and Catchly's internal tools.">
+<meta name="robots" content="noindex">
+<style>
+  :root{
+    --accent:#6D5BD0; --accent-dark:#4C3FA8; --navy:#1C1B22; --ink:#1C1B22;
+    --bg:#ffffff; --soft:#F4F2FB; --muted:#6B6879; --line:#E4E0F5;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+  .wrap{max-width:760px;margin:0 auto;padding:0 24px}
+  a{color:var(--accent-dark)}
+  a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+  header{border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+  .logo{font-weight:800;font-size:1.35rem;color:var(--navy);text-decoration:none}
+  .logo .ai{color:var(--accent-dark)}
+  main{padding:48px 0 64px}
+  h1{font-size:2rem;line-height:1.25;color:var(--navy);margin-bottom:8px}
+  h2{font-size:1.25rem;color:var(--navy);margin:36px 0 10px}
+  p,li{margin-bottom:10px}
+  ul{padding-left:22px}
+  .updated{color:var(--muted);font-size:.92rem;margin-bottom:28px}
+  footer{border-top:1px solid var(--line);padding:34px 0;color:var(--muted);font-size:.9rem}
+  .foot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px}
+  footer a{text-decoration:none}
+  footer a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="/en/">catchly<span class="ai">ai</span></a>
+    <a href="/privacy/" lang="cs">Česky</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1>Privacy Policy</h1>
+  <p class="updated">Effective December 8, 2026</p>
+
+  <h2>Who is responsible</h2>
+  <p>The data controller is Daniel Becher, Ostrava, Czech Republic ("Catchly"). For any privacy matter, contact <a href="mailto:daniel@catchlyai.com">daniel@catchlyai.com</a>.</p>
+
+  <h2>The catchlyai.com website</h2>
+  <ul>
+    <li><b>Analytics and cookies:</b> the website uses no analytics or advertising tools and sets no tracking cookies.</li>
+    <li><b>Hosting:</b> the website is hosted on Netlify, which processes IP addresses and browser details in server logs on every visit.</li>
+    <li><b>Email:</b> if you write to us, we use your address and message only to reply and to discuss working together.</li>
+    <li><b>Voice demo:</b> when you start a demo call, your browser asks for microphone access and your voice is sent for processing to Vapi, our voice technology provider. Please do not share sensitive information in the demo.</li>
+  </ul>
+
+  <h2>Internal automation tools and Google user data</h2>
+  <p>Catchly runs its own internal tools (n8n at n8n.catchlyai.com and the rclone backup tool) that connect through Google OAuth <b>only to Google accounts owned by the operator</b>. These applications are not offered to the public, and no third party signs in to them.</p>
+  <ul>
+    <li><b>Gmail:</b> sending automated emails (such as a daily summary) from the operator's own account.</li>
+    <li><b>Google Drive:</b> storing backup copies of the operator's databases in the operator's own Google Drive. The tool can only access files it created itself.</li>
+  </ul>
+  <p>Data obtained through Google APIs is not shared with third parties, not sold, and not used for advertising or for training AI models. Catchly's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+  <p>Access can be revoked at any time in your Google Account under <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Third-party apps with account access</a>.</p>
+
+  <h2>Retention</h2>
+  <p>Email correspondence is kept for the duration of the discussion and afterwards only as long as the law requires. Database backups are deleted automatically after 30 days.</p>
+
+  <h2>Your rights</h2>
+  <p>You have the right to access, correct or delete your data, to restrict or object to processing, and to data portability. Write to <a href="mailto:daniel@catchlyai.com">daniel@catchlyai.com</a>. You may also lodge a complaint with the Czech Office for Personal Data Protection (<a href="https://uoou.gov.cz" target="_blank" rel="noopener">uoou.gov.cz</a>).</p>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© 2026 Catchly · Daniel Becher</span>
+    <span><a href="mailto:daniel@catchlyai.com">daniel@catchlyai.com</a> · <a href="/en/">catchlyai.com</a></span>
+  </div>
+</footer>
+
+</body>
+</html>

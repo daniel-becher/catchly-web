@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ochrana osobních údajů | Catchly</title>
+<meta name="description" content="Zásady ochrany osobních údajů webu catchlyai.com a interních nástrojů Catchly.">
+<meta name="robots" content="noindex">
+<style>
+  :root{
+    --accent:#6D5BD0; --accent-dark:#4C3FA8; --navy:#1C1B22; --ink:#1C1B22;
+    --bg:#ffffff; --soft:#F4F2FB; --muted:#6B6879; --line:#E4E0F5;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+  .wrap{max-width:760px;margin:0 auto;padding:0 24px}
+  a{color:var(--accent-dark)}
+  a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+  header{border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+  .logo{font-weight:800;font-size:1.35rem;color:var(--navy);text-decoration:none}
+  .logo .ai{color:var(--accent-dark)}
+  main{padding:48px 0 64px}
+  h1{font-size:2rem;line-height:1.25;color:var(--navy);margin-bottom:8px}
+  h2{font-size:1.25rem;color:var(--navy);margin:36px 0 10px}
+  h3{font-size:1.05rem;color:var(--navy);margin:22px 0 6px}
+  p,li{margin-bottom:10px}
+  ul{padding-left:22px}
+  .updated{color:var(--muted);font-size:.92rem;margin-bottom:28px}
+  .en{margin-top:48px;padding-top:28px;border-top:1px solid var(--line)}
+  footer{border-top:1px solid var(--line);padding:34px 0;color:var(--muted);font-size:.9rem}
+  .foot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px}
+  footer a{text-decoration:none}
+  footer a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="/">catchly<span class="ai">ai</span></a>
+    <a href="/en/privacy/" lang="en">English</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1>Ochrana osobních údajů</h1>
+  <p class="updated">Platné od 8. 12. 2026</p>
+
+  <h2>Kdo údaje zpracovává</h2>
+  <p>Správcem osobních údajů je Daniel Becher, Ostrava (dále „Catchly“). Kontakt ve všech věcech ochrany osobních údajů: <a href="mailto:daniel@catchlyai.com">daniel@catchlyai.com</a>.</p>
+
+  <h2>Web catchlyai.com</h2>
+  <ul>
+    <li><b>Analytika a cookies:</b> web nepoužívá analytické ani reklamní nástroje a nenastavuje sledovací cookies.</li>
+    <li><b>Hosting:</b> web běží na službě Netlify, která při každé návštěvě technicky zpracovává IP adresu a údaje o prohlížeči v serverových záznamech.</li>
+    <li><b>E-mail:</b> když nám napíšete, použijeme vaši adresu a obsah zprávy jen k odpovědi a k jednání o spolupráci.</li>
+    <li><b>Hlasová ukázka:</b> když spustíte ukázkový hovor, prohlížeč požádá o přístup k mikrofonu a váš hlas se přenáší ke zpracování službě Vapi (poskytovatel hlasové technologie). Ukázku nepoužívejte k sdělování citlivých údajů.</li>
+  </ul>
+
+  <h2>Interní automatizační nástroje a data Google</h2>
+  <p>Catchly provozuje vlastní interní nástroje (n8n na serveru n8n.catchlyai.com a zálohovací nástroj rclone), které se přes Google OAuth připojují <b>výhradně k Google účtům provozovatele</b>. Tyto aplikace nejsou určené pro veřejnost a žádná třetí osoba se do nich nepřihlašuje.</p>
+  <ul>
+    <li><b>Gmail:</b> odesílání automatických e-mailů (např. denního souhrnu) z účtu provozovatele.</li>
+    <li><b>Google Drive:</b> ukládání záložních kopií databází provozovatele do jeho Google Drive. Nástroj má přístup jen k souborům, které sám vytvořil.</li>
+  </ul>
+  <p>Data získaná přes Google API se nepředávají třetím stranám, neprodávají se, nepoužívají se k reklamě ani k trénování modelů AI. Používání a přenos informací z Google API se řídí <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, včetně požadavků na omezené použití (Limited Use).</p>
+  <p>Přístup lze kdykoli odvolat v nastavení Google účtu na stránce <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Aplikace třetích stran s přístupem k účtu</a>.</p>
+
+  <h2>Doba uložení</h2>
+  <p>E-mailovou komunikaci uchováváme po dobu jednání a následně jen tak dlouho, jak to vyžadují právní předpisy. Zálohy databází se automaticky mažou po 30 dnech.</p>
+
+  <h2>Vaše práva</h2>
+  <p>Máte právo na přístup ke svým údajům, jejich opravu nebo výmaz, omezení zpracování, přenositelnost a právo vznést námitku. Napište na <a href="mailto:daniel@catchlyai.com">daniel@catchlyai.com</a>. Stížnost můžete podat také u Úřadu pro ochranu osobních údajů (<a href="https://uoou.gov.cz" target="_blank" rel="noopener">uoou.gov.cz</a>).</p>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© 2026 Catchly · Daniel Becher</span>
+    <span><a href="mailto:daniel@catchlyai.com">daniel@catchlyai.com</a> · <a href="/">catchlyai.com</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
